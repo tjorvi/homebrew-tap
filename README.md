@@ -1,9 +1,14 @@
 # Homebrew tap
 
-Add this tap with Homebrew.
+## nanokern
 
-    brew tap tjorvi/tap
+Run isolated Linux workloads and agent sessions on Apple silicon Macs.
 
-## Formulae
+```sh
+brew install tjorvi/tap/nanokern
+nanokern hello
+```
 
-No formulae are published yet. The first planned formula is [nanokern](https://github.com/tjorvi/nanokern) for Apple silicon Macs.
+The formula installs the signed Swift runner and the nanoagent MCP server.
+Borderguard and its catalog are private to the installation. Workloads and
+agent sessions require [separate guest data](https://github.com/tjorvi/nanokern/blob/v0.1.0/README.md#install-with-homebrew).

@@ -10,5 +10,11 @@ nanokern doctor
 ```
 
 The formula installs the signed Swift runner and the nanoagent MCP server.
-Borderguard and its catalog are private to the installation. Workloads and
-agent sessions require [separate guest data](https://github.com/tjorvi/nanokern/blob/v0.1.2/README.md#install-with-homebrew).
+Borderguard and its catalog are private to the installation.
+
+Point your MCP client at `nanoagent mcp`. The first session pulls the guest
+runtime and requested CLI. Use `nanoagent pull` to prefetch both or
+`nanoagent mcp --no-pull` to disable downloads. Live agents require
+[host policy and login](https://github.com/tjorvi/nanokern/blob/v0.1.6/docs/agent-workflows.md#host-configuration).
+The standalone `nanokern workload` command still requires
+[separate guest data](https://github.com/tjorvi/nanokern/blob/v0.1.6/README.md#build-a-local-tap-for-development).

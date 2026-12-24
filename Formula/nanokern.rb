@@ -1,9 +1,9 @@
 class Nanokern < Formula
   desc "Run isolated Linux workloads and agent sessions on Apple silicon"
   homepage "https://github.com/tjorvi/nanokern"
-  url "https://github.com/tjorvi/nanokern/releases/download/v0.1.17/nanokern-0.1.17-darwin-arm64.tar.gz"
-  version "0.1.17"
-  sha256 "3eaca04deea35a00eb033203066a077bb3552b79a0f9bb291080a0c7788ec20b"
+  url "https://github.com/tjorvi/nanokern/releases/download/v0.1.18/nanokern-0.1.18-darwin-arm64.tar.gz"
+  version "0.1.18"
+  sha256 "441052b5c336900110d799a3690822955d875a057d197619c88f378df665f0fc"
 
   depends_on arch: :arm64
   depends_on :macos
